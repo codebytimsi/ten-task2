@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pulse Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <p class="eyebrow">PROJECT DASHBOARD</p>
+            <h1>Pulse</h1>
+        </div>
+
+        <div class="header-info">
+            <span>Live Data</span>
+            <span class="status-dot"></span>
+        </div>
+    </header>
+
+
+    <main class="dashboard">
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <article class="stat-card">
+                <p>Total Projects</p>
+                <h2 id="totalProjects">0</h2>
+            </article>
+
+            <article class="stat-card">
+                <p>Completed</p>
+                <h2 id="completedProjects">0</h2>
+            </article>
+
+            <article class="stat-card">
+                <p>In Progress</p>
+                <h2 id="progressProjects">0</h2>
+            </article>
+
+            <article class="stat-card">
+                <p>Pending</p>
+                <h2 id="pendingProjects">0</h2>
+            </article>
+
+        </section>
+
+
+        <!-- Filters -->
+        <section class="controls">
+
+            <div class="search-box">
+                <label for="searchInput">Search Projects</label>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by project name or client..."
+                >
+            </div>
+
+
+            <div class="filter-box">
+                <label for="statusFilter">Status</label>
+
+                <select id="statusFilter">
+                    <option value="all">All Statuses</option>
+                    <option value="Completed">Completed</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Pending">Pending</option>
+                </select>
+            </div>
+
+        </section>
+
+
+        <!-- Project Data -->
+        <section class="projects-section">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PROJECTS</p>
+                    <h2>Current Work</h2>
+                </div>
+
+                <span id="resultCount">0 projects</span>
+            </div>
+
+
+            <div id="projectContainer" class="project-grid">
+                <!-- JavaScript will insert projects here -->
+            </div>
+
+            <p id="noResults" class="no-results">
+                No projects found.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
